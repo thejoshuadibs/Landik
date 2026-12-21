@@ -1,3 +1,1 @@
-document.querySelector(".nav-container").lastElementChild.addEventListener("click", () => {
-  alert("You're an attaboy");
-})
+document.querySelector(".nav-container").lastElementChild.addEventListener("click", alert("You're an attaboy"))
